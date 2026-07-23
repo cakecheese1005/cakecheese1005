@@ -42,9 +42,8 @@ Backend-driven ride-sharing platform with JWT authentication, PostgreSQL, REST A
 ## 📚 Currently Learning
 
 - System Design
-- Distributed Systems
-- AWS Cloud
 - Advanced Backend Engineering
+- AI automation tools
 
 ---
 
