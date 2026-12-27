@@ -77,7 +77,7 @@ Document Q&A backend designed so users only get answers from files they're allow
 
 ## 🧪 In the darkroom: currently learning
 
-Backend in depth, system design, RAG, NLP, Go and React
+Backend in depth, system design , RAG and React
 
 <!--
 ## 📷 Shot by me
